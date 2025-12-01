@@ -638,6 +638,44 @@
           }
         }
       }
+    },
+    "/mcp": {
+      "x-zuplo-path": {
+        "pathMode": "open-api"
+      },
+      "post": {
+        "summary": "MCP Server",
+        "description": "Default MCP Server",
+        "x-zuplo-route": {
+          "corsPolicy": "none",
+          "handler": {
+            "export": "mcpServerHandler",
+            "module": "$import(@zuplo/runtime)",
+            "options": {
+              "files": [
+                {
+                  "path": "./config/routes.oas.json",
+                  "operationIds": [
+                    "4733f0d5-9e17-41a7-bb82-7ebdfbe9353e",
+                    "245547d4-86c2-483f-8d1d-16c57d46445d",
+                    "12eeffd2-8838-41a4-9afd-cc2d591b763b",
+                    "89db3514-d3b8-4c5f-b612-b63c1b5ca9c8",
+                    "3de801d6-a72d-4c22-8a3e-b939e4f5c25f",
+                    "b00ecdda-a2c6-4009-afd0-54c3b400ccd7",
+                    "e9f1ebbd-f5fa-4a80-bf8e-6ebc10fa9e80",
+                    "a0537544-06ef-45c7-81e2-ac222aba8b6e",
+                    "bf138e3e-cafb-4d9e-8df0-91015065f428"
+                  ]
+                }
+              ]
+            }
+          },
+          "policies": {
+            "inbound": []
+          }
+        },
+        "operationId": "2c65891d-4cbb-4efd-a1ec-78e407316108"
+      }
     }
   },
   "components": {
